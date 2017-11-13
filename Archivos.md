@@ -7,7 +7,7 @@
 
 Carpeta _practica1R_: Actividad con R 
 
-* diag-salud.html: informe sobre la generación de los datos realizado con RStudio y RMarkdown
+* diag-salud-R.pdf: informe sobre la generación de los datos realizado con RStudio y RMarkdown
 
 y otros archivos de trabajo:
 
